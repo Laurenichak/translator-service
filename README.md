@@ -2,6 +2,8 @@
 
 A production-ready REST API service for translating between Hebrew↔Russian and English→Hebrew using HelsinkiNLP MarianMT models via HuggingFace Transformers.
 
+**Repository:** [https://github.com/Laurenichak/translator-service](https://github.com/Laurenichak/translator-service)
+
 ## Features
 
 - **Supported Language Pairs:**
@@ -93,8 +95,9 @@ Returns the health status of the service.
 
 ## Local Development
 
-1. **Navigate to the project directory:**
+1. **Clone the repository:**
    ```bash
+   git clone https://github.com/Laurenichak/translator-service.git
    cd translator-service
    ```
 
